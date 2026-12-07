@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" width="420" height="420"><g transform="translate(-70 -10)">
+<ellipse cx="205" cy="548" rx="120" ry="12" fill="#C98A98" opacity=".22"/>
+<!-- tóc sau + búi -->
+<circle cx="268" cy="62" r="40" fill="#4B3138" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 170C84 80 140 42 205 42s122 40 114 132c-4 52 6 80 20 98-30 14-62 8-76-8H146c-16 16-48 22-76 8 16-20 26-48 22-102z" fill="#4B3138" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- trâm cài -->
+<path d="M246 78L318 30" stroke="#D9A441" stroke-width="8" stroke-linecap="round"/>
+<circle cx="322" cy="28" r="11" fill="#E8607C" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M322 40v22" stroke="#D9A441" stroke-width="4"/><circle cx="322" cy="66" r="5" fill="#E8607C"/>
+<!-- chân -->
+<path d="M172 462v68h26v-68zM214 462v68h26v-68z" fill="#FFE6D8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 526h36v16q-22 8-44 0 0-12 8-16zM212 526h36q8 4 8 16-22 8-44 0z" fill="#5A3A42" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- váy -->
+<path d="M146 362h120l26 108q-86 22-172 0z" fill="#8E4A60" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 386l-12 84M232 386l12 84M206 390v86" stroke="#6F374A" stroke-width="3"/>
+<!-- áo cổ đứng -->
+<path d="M160 262q45-22 92 0l22 112q-68 20-136 0z" fill="#F2A7B8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M183 250q23 12 46 0l-3 26q-20 10-40 0z" fill="#FFF6F2" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M205 280c10 14 30 22 46 24" fill="none" stroke="#B9526C" stroke-width="5"/>
+<path d="M205 280v100" stroke="#B9526C" stroke-width="5"/>
+<g stroke="#B9526C" stroke-width="4" fill="#FFD56B"><path d="M194 304h22M194 332h22M194 360h22"/><circle cx="205" cy="304" r="5"/><circle cx="205" cy="332" r="5"/><circle cx="205" cy="360" r="5"/></g>
+<path d="M142 372q68 18 132 0" fill="none" stroke="#B9526C" stroke-width="7"/>
+<!-- tay trái cầm que chỉ -->
+<path d="M32 192l66 96" stroke="#9C6A48" stroke-width="11" stroke-linecap="round"/><circle cx="32" cy="192" r="8" fill="#E8607C" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 272q-26 8-46 26l-30-20-22 26 40 40q16 12 34-2l30-26z" fill="#F2A7B8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86" cy="284" r="19" fill="#FFE6D8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 296l16 14" stroke="#B9526C" stroke-width="7"/>
+<!-- tay phải ôm sách -->
+<path d="M248 272q34 10 42 62 4 34-26 44l-42 8-6-34 34-10-18-46z" fill="#F2A7B8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(-8 224 346)"><rect x="188" y="304" width="72" height="90" rx="8" fill="#FFF3E0" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="188" y="304" width="16" height="90" rx="6" fill="#D96A83" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="232" y="358" font-size="32" font-family="KaiTi,STKaiti,serif" text-anchor="middle" fill="#5A3A42">汉语</text></g>
+<circle cx="226" cy="380" r="18" fill="#FFE6D8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- mặt -->
+<path d="M118 160c0-52 36-82 87-82s89 30 89 84c0 58-38 94-89 94s-87-38-87-96z" fill="#FFE6D8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- tai -->
+<ellipse cx="296" cy="178" rx="15" ry="21" fill="#FFE6D8" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="297" cy="204" r="7" fill="#FFD56B" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- mái -->
+<path d="M110 168C102 96 148 56 208 56c64 0 100 44 94 112-30-8-62-30-78-62-18 34-60 62-114 62z" fill="#4B3138" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 92q26-22 62-24" fill="none" stroke="#8A6670" stroke-width="7" stroke-linecap="round"/>
+<!-- mắt, kính, miệng -->
+<ellipse cx="165" cy="180" rx="9" ry="13" fill="#5A3A42"/><ellipse cx="247" cy="180" rx="9" ry="13" fill="#5A3A42"/>
+<circle cx="168" cy="175" r="3.5" fill="#fff"/><circle cx="250" cy="175" r="3.5" fill="#fff"/>
+<path d="M150 154q14-9 28-2M234 152q14-7 28 2" fill="none" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#B9526C" stroke-width="5"><circle cx="165" cy="182" r="29"/><circle cx="247" cy="182" r="29"/><path d="M194 178q12-9 24 0M276 176l16-4"/></g>
+<ellipse cx="146" cy="218" rx="16" ry="9" fill="#F59AA8" opacity=".6"/><ellipse cx="266" cy="218" rx="16" ry="9" fill="#F59AA8" opacity=".6"/>
+<path d="M186 220q20 30 40 0z" fill="#E8607C" stroke="#5A3A42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

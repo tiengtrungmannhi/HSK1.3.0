@@ -1,0 +1,10 @@
+HSK1 — Bài 1: AI小语，你好！
+Giải nén cả thư mục rồi bấm đúp index.html. Phím mũi tên để chuyển trang, nút Mục lục để nhảy trang.
+Âm lượng file nghe: nút − + ở thanh dưới.
+Ô LOGO / TÊN GIÁO VIÊN (góc trên bên trái): bấm vào ô rồi gõ tên; hoặc chép ảnh logo tên logo-gv.png vào thư mục shared.
+
+NGUỒN
+- Nội dung, tranh, video, file nghe cả bài: PPT "第1课 AI小语，你好" do giáo viên cung cấp.
+- Giọng đọc từng từ, từng câu: file nghe giáo trình đã dùng ở bộ HSK1 trước.
+- Hình cô giáo, nền, ống thăm: tự vẽ.
+- Ảnh động nét chữ: bộ HSK1 trước. Cách nhớ chữ: viết gọn theo 汉字教学手册.
